@@ -1,0 +1,11 @@
+# Playwright Project Files - Ignore List
+
+node_modules/
+.playwright/
+playwright-report/
+.env
+.env.local
+*.log
+dist/
+build/
+coverage/
